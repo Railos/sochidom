@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — Страница не найдена | СочиДом</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css">
+  <style>
+    .error-page {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 24px;
+      background: linear-gradient(160deg, #ffffff 0%, #EBF4FF 60%, #FFF1F2 100%);
+    }
+    .error-page__code {
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(6rem, 20vw, 10rem);
+      font-weight: 900;
+      line-height: 1;
+      background: linear-gradient(135deg, var(--coral) 0%, #ff8a65 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 16px;
+    }
+    .error-page__emoji { font-size: 3rem; margin-bottom: 20px; }
+    .error-page__title { font-size: 1.75rem; margin-bottom: 12px; }
+    .error-page__sub   { color: var(--text-muted); font-size: 1.0625rem; margin-bottom: 36px; max-width: 420px; }
+    .error-page__actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+  <div class="error-page">
+    <div>
+      <div class="error-page__emoji">🏖</div>
+      <div class="error-page__code">404</div>
+      <h1 class="error-page__title">Страница не найдена</h1>
+      <p class="error-page__sub">
+        Похоже, эта страница уехала на море.<br>
+        Вернитесь на главную — там много отличных квартир в Сочи!
+      </p>
+      <div class="error-page__actions">
+        <a href="/" class="btn btn--primary btn--lg">🏠 На главную</a>
+        <a href="tel:+78002000000" class="btn btn--outline btn--lg">📞 Позвонить</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

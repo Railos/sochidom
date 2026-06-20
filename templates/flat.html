@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="{{ apartment.title }}: {{ apartment.location }}, до {{ apartment.guests }} гостей, {{ apartment.area }} м². Цена от {{ apartment.price | price }} ₽ за ночь.">
+  <title>{{ apartment.title }} — СочиДом</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>">
+</head>
+<body>
+<header class="header">
+  <div class="container">
+    <div class="header__inner">
+      <a href="/" class="logo">
+        <div class="logo__icon">🏖</div>
+        <div>
+          <div class="logo__text">Сочи<span>Дом</span></div>
+          <span class="logo__sub">посуточная аренда</span>
+        </div>
+      </a>
+      <nav class="nav">
+        <a href="/#apartments" class="nav__link">Квартиры</a>
+        <a href="/#districts" class="nav__link">Районы</a>
+        <a href="/#reviews" class="nav__link">Отзывы</a>
+        <a href="/#contacts" class="nav__link">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <a href="tel:+78002000000" class="header__phone">8 800 200-00-00</a>
+        <a href="/#booking" class="btn btn--primary btn--sm header__btn">Забронировать</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="flat-page">
+  <section class="flat-hero">
+    <div class="container">
+      <a href="/#apartments" class="flat-back">← Все квартиры</a>
+      <div class="flat-hero__head">
+        <div>
+          {% if apartment.badge %}
+          <span class="badge badge--{{ apartment.badge_type }}">{{ apartment.badge }}</span>
+          {% endif %}
+          <h1>{{ apartment.title }}</h1>
+          <p>📍 {{ apartment.location }}</p>
+        </div>
+        <div class="flat-price-card">
+          <div class="flat-price-card__value">{{ apartment.price | price }} ₽</div>
+          <div class="flat-price-card__suffix">за ночь</div>
+          {% if apartment.price_old %}
+          <div class="flat-price-card__old">{{ apartment.price_old | price }} ₽</div>
+          {% endif %}
+        </div>
+      </div>
+      <div class="flat-gallery">
+        {% for photo in apartment.photos %}
+        <img src="{{ photo }}" alt="{{ apartment.title }} фото {{ loop.index }}" loading="{% if loop.first %}eager{% else %}lazy{% endif %}">
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container flat-layout">
+      <article class="flat-content">
+        <div class="flat-facts">
+          <div><strong>{{ apartment.guests }}</strong><span>гостей</span></div>
+          <div><strong>{{ apartment.area }} м²</strong><span>площадь</span></div>
+          <div><strong>{{ apartment.floor }}</strong><span>этаж</span></div>
+          <div><strong>{{ apartment.rating }}</strong><span>{{ apartment.reviews_count }} отзывов</span></div>
+        </div>
+
+        <h2>Описание</h2>
+        <p>{{ apartment.description }}</p>
+
+        <h2>Что есть в квартире</h2>
+        <div class="flat-amenities">
+          {% for amenity in apartment.amenities %}
+          <span>{{ amenity }}</span>
+          {% endfor %}
+        </div>
+      </article>
+
+      <aside class="flat-booking">
+        <div class="flat-booking__title">Забронировать {{ apartment.title }}</div>
+        <div class="flat-booking__meta">
+          <span>До {{ apartment.guests }} гостей</span>
+          <span>{{ apartment.district }}</span>
+        </div>
+        <a href="/#booking" class="btn btn--primary btn--block">Оставить заявку</a>
+        <a href="https://wa.me/78002000000?text=Хочу забронировать {{ apartment.title }}" class="btn btn--outline btn--block">Написать в WhatsApp</a>
+        <p>Менеджер подтвердит доступность и итоговую стоимость с учетом дат.</p>
+      </aside>
+    </div>
+  </section>
+
+  {% if similar_apartments %}
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-head__eyebrow">Похожие варианты</div>
+        <h2 class="section-head__title">Можно рассмотреть еще</h2>
+      </div>
+      <div class="apartments-grid apartments-grid--compact">
+        {% for apt in similar_apartments %}
+        <article class="apt-card">
+          <a href="/flats/{{ apt.slug }}" class="apt-card__image">
+            <img src="{{ apt.image }}" alt="{{ apt.title }}" loading="lazy">
+          </a>
+          <div class="apt-card__body">
+            <h3 class="apt-card__title"><a href="/flats/{{ apt.slug }}">{{ apt.title }}</a></h3>
+            <div class="apt-card__location"><span class="apt-card__location-icon">📍</span> {{ apt.location }}</div>
+            <div class="apt-card__meta">
+              <span class="apt-card__meta-item">👤 до {{ apt.guests }} гостей</span>
+              <span class="apt-card__meta-item">📐 {{ apt.area }} м²</span>
+            </div>
+          </div>
+          <div class="apt-card__footer">
+            <div class="apt-card__price">
+              <span class="apt-card__price-val">{{ apt.price | price }} ₽</span>
+              <span class="apt-card__price-suffix"> / ночь</span>
+            </div>
+            <a class="btn btn--primary btn--sm" href="/flats/{{ apt.slug }}">Смотреть</a>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+  {% endif %}
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__bottom">
+      <span>© {{ year }} СочиДом. Все права защищены.</span>
+      <a href="/#contacts" class="footer__bottom-link">Контакты</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Посуточная аренда квартир в Сочи без комиссии. 10 апартаментов в центре, Адлере, Красной Поляне и других районах. Заезд по коду. Работаем 7 дней.">
+  <title>СочиДом — Посуточная аренда квартир в Сочи</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="/static/css/style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏠</text></svg>">
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════════════
+     HEADER
+════════════════════════════════════════════════════ -->
+<header class="header" id="top">
+  <div class="container">
+    <div class="header__inner">
+
+      <a href="/" class="logo">
+        <div class="logo__icon">🏖</div>
+        <div>
+          <div class="logo__text">Сочи<span>Дом</span></div>
+          <span class="logo__sub">посуточная аренда</span>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a href="#apartments" class="nav__link">Квартиры</a>
+        <a href="#deal"       class="nav__link">Акции</a>
+        <a href="#districts"  class="nav__link">Районы</a>
+        <a href="#reviews"    class="nav__link">Отзывы</a>
+        <a href="#faq"        class="nav__link">Вопросы</a>
+        <a href="#excursions" class="nav__link">Экскурсии</a>
+        <a href="#contacts"   class="nav__link">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:+78002000000" class="header__phone">8 800 200-00-00</a>
+        <a href="#booking" class="btn btn--primary btn--sm header__btn">Забронировать</a>
+        <button class="burger" aria-label="Меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#apartments" class="mobile-menu__link">🏠 Квартиры</a>
+  <a href="#deal"       class="mobile-menu__link">🔥 Акции</a>
+  <a href="#districts"  class="mobile-menu__link">📍 Районы</a>
+  <a href="#reviews"    class="mobile-menu__link">⭐ Отзывы</a>
+  <a href="#faq"        class="mobile-menu__link">❓ Вопросы</a>
+  <a href="#excursions" class="mobile-menu__link">🗺 Экскурсии</a>
+  <a href="#contacts"   class="mobile-menu__link">📞 Контакты</a>
+  <div class="mobile-menu__phone">
+    <a href="tel:+78002000000">8 800 200-00-00</a>
+  </div>
+  <div class="mobile-menu__actions">
+    <a href="#booking" class="btn btn--primary btn--block">Забронировать</a>
+    <a href="https://wa.me/78002000000" class="btn btn--outline btn--block">WhatsApp</a>
+  </div>
+</div>
+
+
+<!-- ════════════════════════════════════════════════════
+     HERO
+════════════════════════════════════════════════════ -->
+<section class="hero" id="hero">
+  <!-- Decorative blobs -->
+  <div class="hero__bg-blob hero__bg-blob--1"></div>
+  <div class="hero__bg-blob hero__bg-blob--2"></div>
+  <div class="hero__bg-blob hero__bg-blob--3"></div>
+
+  <div class="container">
+    <div class="hero__inner">
+
+      <!-- Left: copy + search form -->
+      <div class="hero__content">
+        <div class="hero__eyebrow">
+          <span class="hero__eyebrow-dot"></span>
+          Сочи · Посуточная аренда
+        </div>
+
+        <h1 class="hero__title">
+          Квартиры в&nbsp;<em>Сочи</em><br>на&nbsp;любой срок
+        </h1>
+
+        <p class="hero__sub">
+          10 проверенных апартаментов от&nbsp;центра до&nbsp;Красной Поляны. Без комиссий, заезд по коду, менеджер всегда на связи.
+        </p>
+
+        <!-- Quick search -->
+        <div class="hero-search">
+          <div class="hero-search__title">Найти квартиру</div>
+          <div class="hero-search__fields">
+            <div class="form-group">
+              <label for="h-checkin">Заезд</label>
+              <input type="date" id="h-checkin" class="form-input">
+            </div>
+            <div class="form-group">
+              <label for="h-checkout">Выезд</label>
+              <input type="date" id="h-checkout" class="form-input">
+            </div>
+            <div class="form-group">
+              <label for="h-guests">Гостей</label>
+              <select id="h-guests" class="form-input form-select">
+                <option value="1">1 гость</option>
+                <option value="2" selected>2 гостя</option>
+                <option value="3">3 гостя</option>
+                <option value="4">4 гостя</option>
+                <option value="5">5+ гостей</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="h-rooms">Тип</label>
+              <select id="h-rooms" class="form-input form-select">
+                <option value="all">Любой</option>
+                <option value="studio">Студия</option>
+                <option value="1room">1-комнатная</option>
+                <option value="2room">2-комнатная</option>
+                <option value="3room">3-комнатная</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="h-district">Район</label>
+              <select id="h-district" class="form-input form-select">
+                <option value="all">Любой район</option>
+                {% for d in districts %}
+                <option value="{{ d.name }}">{{ d.name }}</option>
+                {% endfor %}
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="h-budget">Бюджет до</label>
+              <select id="h-budget" class="form-input form-select">
+                <option value="all">Любой</option>
+                <option value="4000">4 000 ₽</option>
+                <option value="5000">5 000 ₽</option>
+                <option value="7000">7 000 ₽</option>
+                <option value="9000">9 000 ₽</option>
+              </select>
+            </div>
+          </div>
+          <div class="hero-search__footer">
+            <button class="btn btn--primary btn--block" id="hero-search-btn">
+              🔍 Показать квартиры
+            </button>
+          </div>
+          <div class="hero-search__note">✓ Без скрытых комиссий&nbsp;&nbsp;✓ Мгновенное подтверждение</div>
+        </div>
+
+        <!-- Trust badges -->
+        <div class="hero__trust">
+          <div class="hero__trust-item"><span class="hero__trust-icon">✅</span> Без комиссии</div>
+          <div class="hero__trust-item"><span class="hero__trust-icon">🔑</span> Заезд по коду</div>
+          <div class="hero__trust-item"><span class="hero__trust-icon">📞</span> Менеджер 24/7</div>
+          <div class="hero__trust-item"><span class="hero__trust-icon">💳</span> Онлайн-оплата</div>
+        </div>
+      </div>
+
+      <!-- Right: visual -->
+      <div class="hero__visual">
+        <div class="hero__cards-stack">
+          <div class="hero__card-main">
+            <img src="/static/img/apartments/flat-2-1.jpg" alt="Апартаменты в Сочи" loading="eager">
+          </div>
+          <!-- Floating card 1 -->
+          <div class="hero__card-float">
+            <div class="hero__card-float-icon">⭐</div>
+            <div>
+              <div class="hero__card-float-val">4.9 / 5.0</div>
+              <div class="hero__card-float-lbl">Средний рейтинг</div>
+            </div>
+          </div>
+          <!-- Floating card 2 -->
+          <div class="hero__card-float2">
+            <div class="hero__card-float2-val">10</div>
+            <div class="hero__card-float2-lbl">квартир в управлении</div>
+          </div>
+        </div>
+
+        <!-- Mini stats strip below image -->
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <div class="hero__stat-val">10</div>
+            <div class="hero__stat-lbl">квартир</div>
+          </div>
+          <div class="hero__stat">
+            <div class="hero__stat-val">5</div>
+            <div class="hero__stat-lbl">районов</div>
+          </div>
+          <div class="hero__stat">
+            <div class="hero__stat-val">0%</div>
+            <div class="hero__stat-lbl">комиссия</div>
+          </div>
+          <div class="hero__stat">
+            <div class="hero__stat-val">15 мин</div>
+            <div class="hero__stat-lbl">ответ</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Wave Divider -->
+<div class="wave-divider" style="background:#F7FAFF">
+  <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,30 C240,60 480,0 720,30 C960,60 1200,0 1440,30 L1440,0 L0,0 Z" fill="#ffffff"/>
+  </svg>
+</div>
+
+
+<!-- ════════════════════════════════════════════════════
+     STATS
+════════════════════════════════════════════════════ -->
+<section class="stats section--alt" id="advantages">
+  <div class="container">
+    <div class="stats__grid">
+
+      <div class="stat-card">
+        <div class="stat-card__icon">🏠</div>
+        <div class="stat-card__val" data-target="10">10</div>
+        <div class="stat-card__label">апартаментов в Сочи</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-card__icon">💰</div>
+        <div class="stat-card__val">0%</div>
+        <div class="stat-card__label">комиссий — платите только хозяину</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-card__icon">⚡</div>
+        <div class="stat-card__val">15 мин</div>
+        <div class="stat-card__label">среднее время ответа менеджера</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Wave Divider -->
+<div class="wave-divider" style="background:white">
+  <svg viewBox="0 0 1440 50" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <path d="M0,25 C360,50 1080,0 1440,25 L1440,50 L0,50 Z" fill="#F7FAFF"/>
+  </svg>
+</div>
+
+
+<!-- ════════════════════════════════════════════════════
+     DEAL OF THE DAY
+════════════════════════════════════════════════════ -->
+<section class="section" id="deal">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-head__eyebrow">🔥 Только сегодня</div>
+      <h2 class="section-head__title">Предложение дня</h2>
+      <p class="section-head__sub">Специальная цена действует до конца суток. Успейте забронировать!</p>
+    </div>
+
+    <div class="deal-card">
+      <!-- Image -->
+      <div class="deal-card__image">
+        <img src="{{ deal.image }}" alt="{{ deal.title }}" loading="lazy">
+        <div class="deal-card__image-overlay"></div>
+        <div class="deal-card__badge">–15%</div>
+      </div>
+
+      <!-- Content -->
+      <div class="deal-card__content">
+        <div class="deal-card__eyebrow">Предложение дня · {{ deal.district }}</div>
+        <div class="deal-card__title">{{ deal.title }}</div>
+
+        <div class="deal-card__location">
+          📍 {{ deal.location }} · {{ deal.area }} м² · {{ deal.floor }} эт.
+        </div>
+
+        <!-- Countdown -->
+        <div>
+          <div style="font-size:.8rem;opacity:.7;margin-bottom:8px;text-transform:uppercase;letter-spacing:.08em;">Осталось времени:</div>
+          <div class="deal-card__timer">
+            <div class="timer-unit">
+              <span class="timer-unit__val" id="timer-h">--</span>
+              <span class="timer-unit__lbl">часов</span>
+            </div>
+            <div class="timer-unit">
+              <span class="timer-unit__val" id="timer-m">--</span>
+              <span class="timer-unit__lbl">минут</span>
+            </div>
+            <div class="timer-unit">
+              <span class="timer-unit__val" id="timer-s">--</span>
+              <span class="timer-unit__lbl">секунд</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Price -->
+        <div class="deal-card__price">
+          <span class="deal-card__price-current">{{ deal_price_disc | price }} ₽</span>
+          <span class="deal-card__price-old">{{ deal.price | price }} ₽</span>
+          <span class="deal-card__price-suffix">/ сутки</span>
+        </div>
+
+        <!-- Amenities -->
+        <div class="deal-card__amenities">
+          {% for a in deal.amenities %}
+          <span class="deal-card__amenity">{{ a }}</span>
+          {% endfor %}
+        </div>
+
+        <!-- Actions -->
+        <div class="deal-card__actions">
+          <button class="btn btn--white" data-scroll-to="booking">Забронировать</button>
+          <a href="https://wa.me/78002000000" class="btn btn--outline" style="border-color:rgba(255,255,255,.5);color:#fff;">
+            WhatsApp
+          </a>
+        </div>
+
+        <div style="font-size:.8rem;opacity:.6;margin-top:4px;">
+          ✓ Бесплатная отмена за 48 ч&nbsp;&nbsp;✓ Без комиссии
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════
+     APARTMENTS GRID
+════════════════════════════════════════════════════ -->
+<section class="section section--alt" id="apartments">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-head__eyebrow">Наш фонд</div>
+      <h2 class="section-head__title">Все апартаменты</h2>
+      <p class="section-head__sub">Каждая квартира проверена нашим менеджером. Фото соответствуют реальности.</p>
+    </div>
+
+    <!-- Filters -->
+    <div class="filter-tabs">
+      <button class="filter-tab active" data-filter="all">🏠 Все</button>
+      <button class="filter-tab" data-filter="studio">Студии</button>
+      <button class="filter-tab" data-filter="1room">1-комнатные</button>
+      <button class="filter-tab" data-filter="2room">2-комнатные</button>
+      <button class="filter-tab" data-filter="3room">3-комнатные</button>
+    </div>
+
+    <!-- Grid -->
+    <div class="apartments-grid">
+      {% for apt in apartments %}
+      <article class="apt-card" data-type="{{ apt.type }}" data-guests="{{ apt.guests }}" data-district="{{ apt.district }}" data-price="{{ apt.price }}">
+
+        <div class="apt-card__image">
+          <a href="/flats/{{ apt.slug }}" class="apt-card__image-link">
+            <img src="{{ apt.image }}" alt="{{ apt.title }}" loading="lazy">
+          </a>
+          {% if apt.badge %}
+          <div class="apt-card__badge">
+            <span class="badge badge--{{ apt.badge_type }}">{{ apt.badge }}</span>
+          </div>
+          {% endif %}
+          <button class="apt-card__favorite" title="В избранное">🤍</button>
+        </div>
+
+        <div class="apt-card__body">
+          <h3 class="apt-card__title"><a href="/flats/{{ apt.slug }}">{{ apt.title }}</a></h3>
+          <div class="apt-card__location">
+            <span class="apt-card__location-icon">📍</span> {{ apt.location }}
+          </div>
+          <div class="apt-card__meta">
+            <span class="apt-card__meta-item">👤 до {{ apt.guests }} гостей</span>
+            <span class="apt-card__meta-item">📐 {{ apt.area }} м²</span>
+            <span class="apt-card__meta-item">🏢 {{ apt.floor }} эт.</span>
+          </div>
+          <div class="apt-card__amenities">
+            {% for a in apt.amenities %}
+            <span class="apt-card__amenity">{{ a }}</span>
+            {% endfor %}
+          </div>
+        </div>
+
+        <div class="apt-card__footer">
+          <div class="apt-card__price">
+            <div>
+              <span class="apt-card__price-val">{{ apt.price | price }} ₽</span>
+              <span class="apt-card__price-suffix"> / ночь</span>
+            </div>
+            {% if apt.price_old %}
+            <div class="apt-card__price-old">{{ apt.price_old | price }} ₽</div>
+            {% endif %}
+          </div>
+
+          <div style="display:flex;align-items:center;gap:12px;">
+            <div class="apt-card__rating">
+              <span class="apt-card__rating-star">★</span>
+              {{ apt.rating }}
+              <span class="apt-card__rating-count">({{ apt.reviews_count }})</span>
+            </div>
+            <a class="btn btn--primary btn--sm" href="/flats/{{ apt.slug }}">Подробнее</a>
+          </div>
+        </div>
+
+      </article>
+      {% endfor %}
+    </div>
+
+    <div class="apartments-empty hidden" id="apartments-empty">
+      По выбранным параметрам квартир не найдено. Попробуйте изменить район, бюджет или количество гостей.
+    </div>
+
+    <div style="text-align:center;margin-top:40px;">
+      <a href="#booking" class="btn btn--outline">Нужна помощь с выбором? Спросите менеджера →</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════
+     BOOKING WIZARD
+════════════════════════════════════════════════════ -->
+<section class="booking-section" id="booking">
+  <div class="container">
+    <div class="booking-inner">
+
+      <!-- Left text -->
+      <div class="booking-left">
+        <div class="section-head__eyebrow" style="color:rgba(255,255,255,.6)">Онлайн-бронирование</div>
+        <h2>Подберём квартиру<br>за 15 минут</h2>
+        <p>Заполните короткую форму — менеджер свяжется, уточнит детали и пришлёт варианты прямо в мессенджер.</p>
+        <div class="booking-features">
+          <div class="booking-feature">
+            <div class="booking-feature__icon">✅</div>
+            Без предоплаты до подтверждения
+          </div>
+          <div class="booking-feature">
+            <div class="booking-feature__icon">🔄</div>
+            Бесплатная отмена за 48 часов
+          </div>
+          <div class="booking-feature">
+            <div class="booking-feature__icon">💬</div>
+            Общение в WhatsApp / Telegram
+          </div>
+          <div class="booking-feature">
+            <div class="booking-feature__icon">🔑</div>
+            Заезд по электронному коду
+          </div>
+          <div class="booking-feature">
+            <div class="booking-feature__icon">🏖</div>
+            Помощь с экскурсиями и трансфером
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: wizard form -->
+      <div class="booking-form-card">
+        <!-- Steps indicator -->
+        <div class="wizard-steps">
+          <div class="wizard-step active" data-step="0">
+            <div class="wizard-step__num">1</div>
+            Даты
+          </div>
+          <div class="wizard-step" data-step="1">
+            <div class="wizard-step__num">2</div>
+            Гости
+          </div>
+          <div class="wizard-step" data-step="2">
+            <div class="wizard-step__num">3</div>
+            Бюджет
+          </div>
+          <div class="wizard-step" data-step="3">
+            <div class="wizard-step__num">4</div>
+            Контакты
+          </div>
+          <div class="wizard-step" data-step="4">
+            <div class="wizard-step__num">✓</div>
+            Готово
+          </div>
+        </div>
+
+        <form id="booking-form" method="post" action="/booking">
+
+          <!-- Step 1: Dates -->
+          <div class="wizard-panel active">
+            <h3>Когда планируете приехать?</h3>
+            <div class="form-group">
+              <label for="w-checkin">Дата заезда</label>
+              <input type="date" id="w-checkin" name="checkin" class="form-input" required>
+            </div>
+            <div class="form-group">
+              <label for="w-checkout">Дата выезда</label>
+              <input type="date" id="w-checkout" name="checkout" class="form-input" required>
+            </div>
+            <div class="wizard-nav">
+              <button type="button" class="btn btn--primary" data-wizard-next>Далее →</button>
+            </div>
+          </div>
+
+          <!-- Step 2: Guests -->
+          <div class="wizard-panel">
+            <h3>Сколько будет гостей?</h3>
+            <div class="form-group">
+              <label for="w-guests">Количество гостей</label>
+              <select id="w-guests" name="guests" class="form-input form-select">
+                <option value="1">1 гость</option>
+                <option value="2" selected>2 гостя</option>
+                <option value="3">3 гостя</option>
+                <option value="4">4 гостя</option>
+                <option value="5">5 гостей</option>
+                <option value="6">6+ гостей</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="w-rooms">Тип квартиры</label>
+              <select id="w-rooms" name="rooms" class="form-input form-select">
+                <option value="any">Не важно</option>
+                <option value="studio">Студия</option>
+                <option value="1room">1-комнатная</option>
+                <option value="2room">2-комнатная</option>
+                <option value="3room">3-комнатная</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="w-district">Район</label>
+              <select id="w-district" name="district" class="form-input form-select">
+                <option value="any">Любой район</option>
+                <option>Центральный</option>
+                <option>Адлер</option>
+                <option>Хоста</option>
+                <option>Красная Поляна</option>
+                <option>Дагомыс</option>
+              </select>
+            </div>
+            <div class="wizard-nav">
+              <button type="button" class="btn btn--ghost" data-wizard-back>← Назад</button>
+              <button type="button" class="btn btn--primary" data-wizard-next>Далее →</button>
+            </div>
+          </div>
+
+          <!-- Step 3: Budget -->
+          <div class="wizard-panel">
+            <h3>Ваш бюджет на сутки?</h3>
+            <div class="form-group">
+              <label for="w-budget">Бюджет</label>
+              <select id="w-budget" name="budget" class="form-input form-select">
+                <option value="up3000">До 3 000 ₽</option>
+                <option value="3-5k" selected>3 000 — 5 000 ₽</option>
+                <option value="5-8k">5 000 — 8 000 ₽</option>
+                <option value="8k+">Свыше 8 000 ₽</option>
+                <option value="any">Бюджет не важен</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="w-comment">Пожелания (необязательно)</label>
+              <textarea id="w-comment" name="comment" class="form-input" rows="3"
+                placeholder="Нужна парковка, детская кроватка, вид на море…"></textarea>
+            </div>
+            <div class="wizard-nav">
+              <button type="button" class="btn btn--ghost" data-wizard-back>← Назад</button>
+              <button type="button" class="btn btn--primary" data-wizard-next>Далее →</button>
+            </div>
+          </div>
+
+          <!-- Step 4: Contacts -->
+          <div class="wizard-panel">
+            <h3>Как с вами связаться?</h3>
+            <div class="form-group">
+              <label for="w-name">Ваше имя</label>
+              <input type="text" id="w-name" name="name" class="form-input" placeholder="Иван" required>
+            </div>
+            <div class="form-group">
+              <label for="w-phone">Телефон / WhatsApp</label>
+              <input type="tel" id="w-phone" name="phone" class="form-input" placeholder="+7 (___) ___-__-__" required>
+            </div>
+            <div class="form-group">
+              <label>Как удобнее общаться?</label>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:4px;">
+                <label style="display:flex;align-items:center;gap:6px;cursor:pointer;font-size:.9rem;">
+                  <input type="radio" name="messenger" value="whatsapp" checked> WhatsApp
+                </label>
+                <label style="display:flex;align-items:center;gap:6px;cursor:pointer;font-size:.9rem;">
+                  <input type="radio" name="messenger" value="telegram"> Telegram
+                </label>
+                <label style="display:flex;align-items:center;gap:6px;cursor:pointer;font-size:.9rem;">
+                  <input type="radio" name="messenger" value="phone"> Звонок
+                </label>
+              </div>
+            </div>
+            <div style="font-size:.8rem;color:var(--text-muted);margin-top:4px;">
+              Нажимая «Отправить», вы соглашаетесь с <a href="#" style="color:var(--coral)">политикой конфиденциальности</a>.
+            </div>
+            <div class="wizard-nav">
+              <button type="button" class="btn btn--ghost" data-wizard-back>← Назад</button>
+              <button type="submit" class="btn btn--primary" style="flex:1;">Отправить заявку ✓</button>
+            </div>
+          </div>
+
+          <!-- Step 5: Done -->
+          <div class="wizard-panel" style="text-align:center;padding:20px 0;">
+            <div style="font-size:3rem;margin-bottom:16px;">🎉</div>
+            <h3 style="color:var(--green);margin-bottom:12px;">Заявка отправлена!</h3>
+            <p style="color:var(--text-muted);margin-bottom:24px;line-height:1.6;">
+              Менеджер перезвонит в течение 15 минут<br>и подберёт лучший вариант для вас.
+            </p>
+            <a href="https://wa.me/78002000000" class="btn btn--primary btn--block">
+              💬 Написать в WhatsApp
+            </a>
+          </div>
+
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════
+     DISTRICTS
+════════════════════════════════════════════════════ -->
+<section class="section" id="districts">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-head__eyebrow">Где снять</div>
+      <h2 class="section-head__title">Районы Сочи</h2>
+      <p class="section-head__sub">Выберите район — расскажем, что рядом и сколько стоит аренда.</p>
+    </div>
+
+    <div class="districts__tabs">
+      {% for d in districts %}
+      <button class="district-tab {% if loop.first %}active{% endif %}" data-district="{{ d.name }}">
+        {{ d.name }}
+      </button>
+      {% endfor %}
+    </div>
+
+    {% for d in districts %}
+    <div class="district-panel {% if loop.first %}active{% endif %}" data-district="{{ d.name }}">
+      <div class="district-info">
+        <div class="district-info__title">{{ d.name }}</div>
+        <div class="district-info__desc">{{ d.desc }}</div>
+        <div class="district-info__stats">
+          <div class="district-stat">
+            <div class="district-stat__label">Квартир в районе</div>
+            <div class="district-stat__val">{{ d.apts }} объектов</div>
+          </div>
+          <div class="district-stat">
+            <div class="district-stat__label">Стоимость</div>
+            <div class="district-stat__val">{{ d.price }}</div>
+          </div>
+          <div class="district-stat">
+            <div class="district-stat__label">До центра Сочи</div>
+            <div class="district-stat__val">
+              {% if d.name == "Центральный" %}в центре
+              {% elif d.name == "Адлер" %}30 мин
+              {% elif d.name == "Хоста" %}15 мин
+              {% elif d.name == "Красная Поляна" %}60 мин
+              {% else %}25 мин{% endif %}
+            </div>
+          </div>
+          <div class="district-stat">
+            <div class="district-stat__label">До пляжа</div>
+            <div class="district-stat__val">
+              {% if d.name == "Красная Поляна" %}горный курорт
+              {% else %}5–15 мин пешком{% endif %}
+            </div>
+          </div>
+        </div>
+        <button class="btn btn--blue" data-scroll-to="apartments" data-filter-district="{{ d.name }}">
+          Смотреть квартиры в {{ d.name }} →
+        </button>
+      </div>
+      <div class="district-map">
+        <div style="text-align:center">
+          <div style="font-size:3.5rem">🗺</div>
+          <div style="font-size:.9rem;color:var(--text-muted);margin-top:8px">{{ d.name }}, Сочи</div>
+          <a href="https://yandex.ru/maps/?text={{ d.name }}+Сочи" target="_blank" class="btn btn--outline btn--sm" style="margin-top:12px">
+            Открыть карту
+          </a>
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════
+     REVIEWS
+════════════════════════════════════════════════════ -->
+<section class="section section--alt" id="reviews">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-head__eyebrow">Отзывы гостей</div>
+      <h2 class="section-head__title">Что говорят наши гости</h2>
+      <p class="section-head__sub">Реальные отзывы с Авито, Яндекс Карт, Суточно.ру и 2ГИС.</p>
+    </div>
+
+    <div class="reviews-slider-wrap">
+      <div class="reviews-slider">
+        {% for r in reviews %}
+        <div class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__avatar">{{ r.avatar }}</div>
+            <div>
+              <div class="review-card__name">{{ r.name }}</div>
+              <div class="review-card__date">{{ r.date }}</div>
+            </div>
+          </div>
+          <div class="review-card__stars">
+            {% for i in range(r.rating) %}
+            <span class="review-card__star">★</span>
+            {% endfor %}
+          </div>
+          <p class="review-card__text">{{ r.text }}</p>
+          <div class="review-card__apt">{{ r.apartment }}</div>
+          <div class="review-card__source">📌 {{ r.source }}</div>
+        </div>
+        {% endfor %}
+        <!-- Duplicate first two for seamless slider feel -->
+        {% for r in reviews[:2] %}
+        <div class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__avatar">{{ r.avatar }}</div>
+            <div>
+              <div class="review-card__name">{{ r.name }}</div>
+              <div class="review-card__date">{{ r.date }}</div>
+            </div>
+          </div>
+          <div class="review-card__stars">
+            {% for i in range(r.rating) %}
+            <span class="review-card__star">★</span>
+            {% endfor %}
+          </div>
+          <p class="review-card__text">{{ r.text }}</p>
+          <div class="review-card__apt">{{ r.apartment }}</div>
+          <div class="review-card__source">📌 {{ r.source }}</div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="slider-controls">
+      <button class="slider-btn slider-btn--prev" aria-label="Назад">←</button>
+      <div class="slider-dots">
+        {% for r in reviews %}
+        <div class="slider-dot {% if loop.first %}active{% endif %}"></div>
+        {% endfor %}
+      </div>
+      <button class="slider-btn slider-btn--next" aria-label="Вперёд">→</button>
+    </div>
+
+    <div class="reviews-cta">
+      <p style="color:var(--text-muted);margin-bottom:16px;">
+        Отзывы собраны с открытых площадок бронирования и карт.
+      </p>
+      <a href="https://yandex.ru/maps" target="_blank" class="btn btn--outline btn--sm">
+        Все отзывы на Яндекс Картах →
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════
+     HOUSE RULES
+════════════════════════════════════════════════════ -->
+<section class="section" id="rules">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-head__eyebrow">Правила проживания</div>
+      <h2 class="section-head__title">Правила для гостей</h2>
+      <p class="section-head__sub">Соблюдение правил позволяет нам поддерживать высокий уровень сервиса для всех гостей.</p>
+    </div>
+
+    <div class="rules-grid">
+      {% for rule in rules %}
+      <div class="rule-card">
+        <div class="rule-card__icon">{{ rule.icon }}</div>
+        <div class="rule-card__title">{{ rule.title }}</div>
+        <div class="rule-card__text">{{ rule.text }}</div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════
+     FAQ
+════════════════════════════════════════════════════ -->
+<section class="section section--alt" id="faq">
+  <div class="container" style="max-width:800px">
+    <div class="section-head">
+      <div class="section-head__eyebrow">Вопросы и ответы</div>
+      <h2 class="section-head__title">Часто спрашивают</h2>
+      <p class="section-head__sub">Не нашли ответ? Напишите нам — ответим в течение 15 минут.</p>
+    </div>
+
+    <div class="faq-list">
+      {% for item in faq %}
+      <div class="faq-item {% if loop.first %}open{% endif %}">
+        <button class="faq-question">
+          {{ item.q }}
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-answer">{{ item.a }}</div>
+      </div>
+      {% endfor %}
+    </div>
+
+    <div style="text-align:center;margin-top:36px;">
+      <p style="color:var(--text-muted);margin-bottom:16px;">Остались вопросы?</p>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+        <a href="tel:+78002000000" class="btn btn--primary">📞 Позвонить</a>
+        <a href="https://wa.me/78002000000" class="btn btn--outline">💬 WhatsApp</a>
+        <a href="https://t.me/sochidom" class="btn btn--outline">✈️ Telegram</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════
+     EXCURSIONS
+════════════════════════════════════════════════════ -->
+<section class="section" id="excursions">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-head__eyebrow">Отдых в Сочи</div>
+      <h2 class="section-head__title">Что посмотреть в Сочи</h2>
+      <p class="section-head__sub">Поможем организовать экскурсии и трансфер. Расскажем о лучших местах.</p>
+    </div>
+
+    <div class="excursions-grid">
+      {% for exc in excursions %}
+      <div class="exc-card">
+        <div class="exc-card__emoji">{{ exc.emoji }}</div>
+        <div class="exc-card__title">{{ exc.title }}</div>
+        <div class="exc-card__desc">{{ exc.desc }}</div>
+        <div class="exc-card__footer">
+          <div class="exc-card__meta">
+            <span>⏱ {{ exc.duration }}</span>
+          </div>
+          <div class="exc-card__price">{{ exc.price }}</div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+
+    <div style="text-align:center;margin-top:40px;">
+      <a href="https://wa.me/78002000000?text=Хочу узнать про экскурсии" class="btn btn--blue">
+        Узнать об экскурсиях в WhatsApp →
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════
+     CTA STRIP
+════════════════════════════════════════════════════ -->
+<section style="background:linear-gradient(135deg,var(--coral) 0%,#ff8a65 100%);padding:60px 0;color:#fff;text-align:center;">
+  <div class="container">
+    <h2 style="color:#fff;margin-bottom:12px;font-size:clamp(1.5rem,3vw,2.25rem);">
+      Готовы к отдыху в Сочи?
+    </h2>
+    <p style="color:rgba(255,255,255,.85);font-size:1.0625rem;margin-bottom:32px;max-width:500px;margin-left:auto;margin-right:auto;">
+      Забронируйте квартиру сейчас и получите скидку 10% на следующий визит.
+    </p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+      <a href="#booking" class="btn btn--white btn--lg">🏠 Забронировать</a>
+      <a href="tel:+78002000000" class="btn btn--lg" style="border:2px solid rgba(255,255,255,.6);color:#fff;">
+        📞 Позвонить нам
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════════ -->
+<footer class="footer" id="contacts">
+  <div class="container">
+    <div class="footer__top">
+
+      <!-- Brand -->
+      <div>
+        <a href="/" class="logo footer__logo">
+          <div class="logo__icon">🏖</div>
+          <div>
+            <div class="logo__text">Сочи<span>Дом</span></div>
+            <span class="logo__sub">посуточная аренда</span>
+          </div>
+        </a>
+        <p class="footer__tagline">
+          Посуточная аренда 10 квартир в Сочи без комиссий. Подбираем варианты под даты, район и бюджет.
+        </p>
+        <div class="footer__socials">
+          <a href="https://vk.com" class="footer__social" title="ВКонтакте">VK</a>
+          <a href="https://t.me/sochidom" class="footer__social" title="Telegram">TG</a>
+          <a href="https://wa.me/78002000000" class="footer__social" title="WhatsApp">WA</a>
+          <a href="https://instagram.com" class="footer__social" title="Instagram">IN</a>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <div>
+        <div class="footer__col-title">Разделы</div>
+        <div class="footer__links">
+          <a href="#apartments" class="footer__link">Все квартиры</a>
+          <a href="#deal"       class="footer__link">Акции и скидки</a>
+          <a href="#districts"  class="footer__link">Районы Сочи</a>
+          <a href="#reviews"    class="footer__link">Отзывы гостей</a>
+          <a href="#excursions" class="footer__link">Экскурсии</a>
+          <a href="#faq"        class="footer__link">Вопросы и ответы</a>
+        </div>
+      </div>
+
+      <!-- Apartments -->
+      <div>
+        <div class="footer__col-title">Квартиры</div>
+        <div class="footer__links">
+          <a href="#apartments" class="footer__link">Студии в Сочи</a>
+          <a href="#apartments" class="footer__link">1-комнатные</a>
+          <a href="#apartments" class="footer__link">2-комнатные</a>
+          <a href="#apartments" class="footer__link">3-комнатные</a>
+          <a href="#apartments" class="footer__link">Квартиры в Адлере</a>
+          <a href="#apartments" class="footer__link">Красная Поляна</a>
+        </div>
+      </div>
+
+      <!-- Contacts -->
+      <div>
+        <div class="footer__col-title">Контакты</div>
+        <div class="footer__contact">
+          <span class="footer__contact-icon">📞</span>
+          <div>
+            <a href="tel:+78002000000">8 800 200-00-00</a><br>
+            <span style="font-size:.8rem;opacity:.5;">Бесплатно по России</span>
+          </div>
+        </div>
+        <div class="footer__contact">
+          <span class="footer__contact-icon">✉️</span>
+          <a href="mailto:hello@sochidom.ru">hello@sochidom.ru</a>
+        </div>
+        <div class="footer__contact">
+          <span class="footer__contact-icon">⏰</span>
+          Ежедневно 08:00 – 23:00
+        </div>
+        <div class="footer__contact">
+          <span class="footer__contact-icon">📍</span>
+          г. Сочи, Краснодарский край
+        </div>
+        <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap;">
+          <a href="https://wa.me/78002000000" class="btn btn--primary btn--sm">WhatsApp</a>
+          <a href="https://t.me/sochidom"     class="btn btn--sm" style="background:rgba(255,255,255,.1);color:#fff;">Telegram</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <span>© {{ year }} СочиДом. Все права защищены.</span>
+      <div class="footer__bottom-links">
+        <a href="#" class="footer__bottom-link">Политика конфиденциальности</a>
+        <a href="#" class="footer__bottom-link">Пользовательское соглашение</a>
+        <a href="#" class="footer__bottom-link">Правила отмены</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ════════════════════════════════════════════════════
+     COOKIE BANNER
+════════════════════════════════════════════════════ -->
+<div class="cookie-banner hidden" id="cookie-banner">
+  <p>
+    Мы используем файлы cookie для улучшения работы сайта.
+    <a href="#">Подробнее</a>
+  </p>
+  <button class="cookie-banner__close" id="cookie-accept">Принять</button>
+</div>
+
+
+<!-- Toast notification -->
+<div class="toast hidden" id="toast"></div>
+
+
+<!-- Scripts -->
+<script src="/static/js/main.js"></script>
+</body>
+</html>
